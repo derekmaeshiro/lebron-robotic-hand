@@ -1,0 +1,3827 @@
+{
+  "creator": "Next Generation Place and Route (Version nextpnr-0.11.1-7-g4d235150)",
+  "modules": {
+    "top": {
+      "settings": {
+        "route": "00000000000000000000000000000001",
+        "router/tmg_ripup": "0 ",
+        "router1/useEstimate": "1 ",
+        "router1/fullCleanupReroute": "1 ",
+        "router1/cleanupReroute": "1 ",
+        "router1/maxIterCnt": "200",
+        "place": "00000000000000000000000000000001",
+        "placer1/startTemp": "1.000000",
+        "placer1/minBelsForGridPick": "64",
+        "placer1/netShareWeight": "0.000000",
+        "placer1/constraintWeight": "10.000000",
+        "placerHeap/cellPlacementTimeout": "8",
+        "placerHeap/noCtrlSet": "0 ",
+        "placerHeap/netShareWeight": "0.000000",
+        "placerHeap/parallelRefine": "0 ",
+        "pack": "00000000000000000000000000000001",
+        "synth": "00000000000000000000000000000001",
+        "placerHeap/timingWeight": "10 ",
+        "placerHeap/criticalityExponent": "2",
+        "placerHeap/beta": "0.900000",
+        "placerHeap/alpha": "0.100000",
+        "seed": "0011000101000001010110010010011001010011010110001001011110010011",
+        "arch.type": " ",
+        "arch.name": "himbaechel",
+        "router": "default",
+        "placer": "heap",
+        "auto_freq": "00000000000000000000000000000000",
+        "timing_driven": "00000000000000000000000000000001",
+        "target_freq": "12000000.000000",
+        "cst.filename": "src/tangnano9k.cst",
+        "packer.partno": "GW1NR-LV9QN88PC6/I5",
+        "packer.chipdb": "GW1N-9C",
+        "packer.arch": "himbaechel/gowin"
+      },
+      "attributes": {
+        "top": "00000000000000000000000000000001"
+      },
+      "ports": {
+        "led": {
+          "direction": "output",
+          "bits": [ 7709 ]
+        },
+        "clk": {
+          "direction": "input",
+          "bits": [ 7708 ]
+        }
+      },
+      "cells": {
+        "counter_DFFR_Q_24_passthrough_lut$": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "00000000000000001111111100000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X2Y3/LUT2"
+          },
+          "port_directions": {
+            "F": "output",
+            "I3": "input"
+          },
+          "connections": {
+            "F": [ 8014 ],
+            "I3": [ 7809 ]
+          }
+        },
+        "counter_DFFR_Q_4_passthrough_lut$": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "00000000000000001111111100000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X1Y1/LUT5"
+          },
+          "port_directions": {
+            "F": "output",
+            "I3": "input"
+          },
+          "connections": {
+            "F": [ 8012 ],
+            "I3": [ 7821 ]
+          }
+        },
+        "counter_DFFR_Q_6_passthrough_lut$": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "00000000000000001111111100000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X5Y2/LUT5"
+          },
+          "port_directions": {
+            "F": "output",
+            "I3": "input"
+          },
+          "connections": {
+            "F": [ 8010 ],
+            "I3": [ 7835 ]
+          }
+        },
+        "counter_DFFR_Q_8_passthrough_lut$": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "00000000000000001111111100000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X2Y1/LUT4"
+          },
+          "port_directions": {
+            "F": "output",
+            "I3": "input"
+          },
+          "connections": {
+            "F": [ 8008 ],
+            "I3": [ 7845 ]
+          }
+        },
+        "counter_DFFR_Q_14_passthrough_lut$": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "00000000000000001111111100000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X3Y3/LUT0"
+          },
+          "port_directions": {
+            "F": "output",
+            "I3": "input"
+          },
+          "connections": {
+            "F": [ 8018 ],
+            "I3": [ 7749 ]
+          }
+        },
+        "counter_DFFR_Q_23_passthrough_lut$": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "00000000000000001111111100000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X2Y3/LUT1"
+          },
+          "port_directions": {
+            "F": "output",
+            "I3": "input"
+          },
+          "connections": {
+            "F": [ 8016 ],
+            "I3": [ 7804 ]
+          }
+        },
+        "counter_DFFR_Q_4_D_ALU_SUM_CIN_ALU_COUT_HEAD_ALULC": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "ALU_MODE": "C2L"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y2/ALU0"
+          },
+          "port_directions": {
+            "I2": "input",
+            "COUT": "output"
+          },
+          "connections": {
+            "I2": [ 7964 ],
+            "COUT": [ 7969 ]
+          }
+        },
+        "GSR": {
+          "hide_name": 0,
+          "type": "GSR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000010",
+            "NEXTPNR_BEL": "X0Y0/GSR"
+          },
+          "port_directions": {
+            "GSRI": "input"
+          },
+          "connections": {
+            "GSRI": [ 7964 ]
+          }
+        },
+        "$PACKER_VCC_DRV": {
+          "hide_name": 1,
+          "type": "GOWIN_VCC",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000010",
+            "NEXTPNR_BEL": "X0Y0/VCC"
+          },
+          "port_directions": {
+            "V": "output"
+          },
+          "connections": {
+            "V": [ 7964 ]
+          }
+        },
+        "led_state_DFFSE_Q_D_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "01"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y1/LUT0",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:135.23-136.15",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [ 7945 ],
+            "F": [ 7947 ]
+          }
+        },
+        "led_state_DFFSE_Q": {
+          "hide_name": 0,
+          "type": "DFFSE",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y1/DFF0",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "SET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input",
+            "CE": "input"
+          },
+          "connections": {
+            "SET": [ 7965 ],
+            "Q": [ 7945 ],
+            "D": [ 7947 ],
+            "CLK": [ 7712 ],
+            "CE": [ 7717 ]
+          }
+        },
+        "led_OBUF_O": {
+          "hide_name": 0,
+          "type": "OBUF",
+          "parameters": {
+            "NET_I": "NET",
+            "NET_O": "NET"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X0Y14/IOBA",
+            "&IO_TYPE=LVCMOS18": "00000000000000000000000000000001",
+            "&PULL_MODE=UP": "00000000000000000000000000000001",
+            "&DRIVE=8": "00000000000000000000000000000001",
+            "keep": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "O": "output",
+            "I": "input"
+          },
+          "connections": {
+            "O": [ 7709 ],
+            "I": [ 7945 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_S0_LUT3_F": {
+          "hide_name": 0,
+          "type": "LUT3",
+          "parameters": {
+            "INIT": "01000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X5Y2/LUT7",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:143.23-144.37",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "I1": "input",
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I2": [ 7841 ],
+            "I1": [ 7836 ],
+            "I0": [ 7830 ],
+            "F": [ 7882 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_S0_LUT2_F": {
+          "hide_name": 0,
+          "type": "LUT2",
+          "parameters": {
+            "INIT": "0100"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y2/LUT7",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:139.23-140.26",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I1": "input",
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I1": [ 7745 ],
+            "I0": [ 7740 ],
+            "F": [ 7886 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1_LUT4_F": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "0001000000000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y1/LUT1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:171.43-171.68|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:165.42-165.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:159.41-159.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:153.41-153.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I3": "input",
+            "I2": "input",
+            "I1": "input",
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I3": [ 7735 ],
+            "I2": [ 7726 ],
+            "I1": [ 7853 ],
+            "I0": [ 7847 ],
+            "F": [ 7939 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O_I0_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "00"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y1/LUT0",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:171.43-171.68|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:165.42-165.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:159.41-159.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:152.41-152.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [  ],
+            "F": [ 7938 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O": {
+          "hide_name": 0,
+          "type": "MUX2_LUT5",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y1/MUX0",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:171.43-171.68|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:165.42-165.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:159.41-159.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:154.14-154.54",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "S0": "input",
+            "O": "output",
+            "I1": "input",
+            "I0": "input"
+          },
+          "connections": {
+            "S0": [ 7751 ],
+            "O": [ 7931 ],
+            "I1": [ 7939 ],
+            "I0": [ 7938 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I1_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "00"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y1/LUT3",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:171.43-171.68|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:165.42-165.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:158.41-158.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:153.41-153.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [  ],
+            "F": [ 7934 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "00"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y1/LUT2",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:171.43-171.68|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:165.42-165.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:158.41-158.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:152.41-152.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [  ],
+            "F": [ 7933 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O": {
+          "hide_name": 0,
+          "type": "MUX2_LUT5",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y1/MUX2",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:171.43-171.68|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:165.42-165.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:158.41-158.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:154.14-154.54",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "S0": "input",
+            "O": "output",
+            "I1": "input",
+            "I0": "input"
+          },
+          "connections": {
+            "S0": [ 7751 ],
+            "O": [ 7930 ],
+            "I1": [ 7934 ],
+            "I0": [ 7933 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O": {
+          "hide_name": 0,
+          "type": "MUX2_LUT6",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y1/MUX1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:171.43-171.68|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:165.42-165.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:160.14-160.54",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "S0": "input",
+            "O": "output",
+            "I1": "input",
+            "I0": "input"
+          },
+          "connections": {
+            "S0": [ 7757 ],
+            "O": [ 7915 ],
+            "I1": [ 7931 ],
+            "I0": [ 7930 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "00"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y1/LUT5",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:171.43-171.68|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:164.41-164.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:159.41-159.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:153.41-153.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [  ],
+            "F": [ 7926 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_I1_MUX2_LUT5_O_I0_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "00"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y1/LUT4",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:171.43-171.68|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:164.41-164.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:159.41-159.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:152.41-152.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [  ],
+            "F": [ 7925 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_I1_MUX2_LUT5_O": {
+          "hide_name": 0,
+          "type": "MUX2_LUT5",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y1/MUX4",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:171.43-171.68|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:164.41-164.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:159.41-159.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:154.14-154.54",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "S0": "input",
+            "O": "output",
+            "I1": "input",
+            "I0": "input"
+          },
+          "connections": {
+            "S0": [ 7751 ],
+            "O": [ 7918 ],
+            "I1": [ 7926 ],
+            "I0": [ 7925 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_I0_MUX2_LUT5_O_I1_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "00"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y1/LUT7",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:171.43-171.68|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:164.41-164.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:158.41-158.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:153.41-153.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [  ],
+            "F": [ 7921 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "00"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y1/LUT6",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:171.43-171.68|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:164.41-164.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:158.41-158.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:152.41-152.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [  ],
+            "F": [ 7920 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_I0_MUX2_LUT5_O": {
+          "hide_name": 0,
+          "type": "MUX2_LUT5",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y1/MUX6",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:171.43-171.68|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:164.41-164.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:158.41-158.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:154.14-154.54",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "S0": "input",
+            "O": "output",
+            "I1": "input",
+            "I0": "input"
+          },
+          "connections": {
+            "S0": [ 7751 ],
+            "O": [ 7917 ],
+            "I1": [ 7921 ],
+            "I0": [ 7920 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O": {
+          "hide_name": 0,
+          "type": "MUX2_LUT6",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y1/MUX5",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:171.43-171.68|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:164.41-164.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:160.14-160.54",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "S0": "input",
+            "O": "output",
+            "I1": "input",
+            "I0": "input"
+          },
+          "connections": {
+            "S0": [ 7757 ],
+            "O": [ 7914 ],
+            "I1": [ 7918 ],
+            "I0": [ 7917 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1_MUX2_LUT7_O": {
+          "hide_name": 0,
+          "type": "MUX2_LUT7",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y1/MUX3",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:171.43-171.68|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:166.14-166.54",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "S0": "input",
+            "O": "output",
+            "I1": "input",
+            "I0": "input"
+          },
+          "connections": {
+            "S0": [ 7886 ],
+            "O": [ 7881 ],
+            "I1": [ 7915 ],
+            "I0": [ 7914 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "00"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y1/LUT1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:170.42-170.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:165.42-165.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:159.41-159.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:153.41-153.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [  ],
+            "F": [ 7910 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O_I0_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "00"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y1/LUT0",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:170.42-170.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:165.42-165.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:159.41-159.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:152.41-152.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [  ],
+            "F": [ 7909 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O": {
+          "hide_name": 0,
+          "type": "MUX2_LUT5",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y1/MUX0",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:170.42-170.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:165.42-165.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:159.41-159.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:154.14-154.54",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "S0": "input",
+            "O": "output",
+            "I1": "input",
+            "I0": "input"
+          },
+          "connections": {
+            "S0": [ 7751 ],
+            "O": [ 7902 ],
+            "I1": [ 7910 ],
+            "I0": [ 7909 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I1_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "00"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y1/LUT3",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:170.42-170.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:165.42-165.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:158.41-158.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:153.41-153.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [  ],
+            "F": [ 7905 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "00"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y1/LUT2",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:170.42-170.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:165.42-165.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:158.41-158.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:152.41-152.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [  ],
+            "F": [ 7904 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O": {
+          "hide_name": 0,
+          "type": "MUX2_LUT5",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y1/MUX2",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:170.42-170.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:165.42-165.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:158.41-158.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:154.14-154.54",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "S0": "input",
+            "O": "output",
+            "I1": "input",
+            "I0": "input"
+          },
+          "connections": {
+            "S0": [ 7751 ],
+            "O": [ 7901 ],
+            "I1": [ 7905 ],
+            "I0": [ 7904 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I1_MUX2_LUT6_O": {
+          "hide_name": 0,
+          "type": "MUX2_LUT6",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y1/MUX1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:170.42-170.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:165.42-165.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:160.14-160.54",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "S0": "input",
+            "O": "output",
+            "I1": "input",
+            "I0": "input"
+          },
+          "connections": {
+            "S0": [ 7757 ],
+            "O": [ 7885 ],
+            "I1": [ 7902 ],
+            "I0": [ 7901 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I0_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "00"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y1/LUT5",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:170.42-170.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:164.41-164.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:159.41-159.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:153.41-153.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [  ],
+            "F": [ 7897 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I0_MUX2_LUT6_O_I1_MUX2_LUT5_O_I0_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "00"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y1/LUT4",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:170.42-170.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:164.41-164.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:159.41-159.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:152.41-152.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [  ],
+            "F": [ 7896 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I0_MUX2_LUT6_O_I1_MUX2_LUT5_O": {
+          "hide_name": 0,
+          "type": "MUX2_LUT5",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y1/MUX4",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:170.42-170.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:164.41-164.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:159.41-159.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:154.14-154.54",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "S0": "input",
+            "O": "output",
+            "I1": "input",
+            "I0": "input"
+          },
+          "connections": {
+            "S0": [ 7751 ],
+            "O": [ 7889 ],
+            "I1": [ 7897 ],
+            "I0": [ 7896 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I0_MUX2_LUT6_O_I0_MUX2_LUT5_O_I1_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "00"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y1/LUT7",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:170.42-170.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:164.41-164.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:158.41-158.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:153.41-153.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [  ],
+            "F": [ 7892 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I0_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "00"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y1/LUT6",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:170.42-170.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:164.41-164.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:158.41-158.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:152.41-152.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [  ],
+            "F": [ 7891 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I0_MUX2_LUT6_O_I0_MUX2_LUT5_O": {
+          "hide_name": 0,
+          "type": "MUX2_LUT5",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y1/MUX6",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:170.42-170.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:164.41-164.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:158.41-158.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:154.14-154.54",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "S0": "input",
+            "O": "output",
+            "I1": "input",
+            "I0": "input"
+          },
+          "connections": {
+            "S0": [ 7751 ],
+            "O": [ 7888 ],
+            "I1": [ 7892 ],
+            "I0": [ 7891 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I0_MUX2_LUT6_O": {
+          "hide_name": 0,
+          "type": "MUX2_LUT6",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y1/MUX5",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:170.42-170.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:164.41-164.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:160.14-160.54",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "S0": "input",
+            "O": "output",
+            "I1": "input",
+            "I0": "input"
+          },
+          "connections": {
+            "S0": [ 7757 ],
+            "O": [ 7884 ],
+            "I1": [ 7889 ],
+            "I0": [ 7888 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0_MUX2_LUT7_O": {
+          "hide_name": 0,
+          "type": "MUX2_LUT7",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y1/MUX3",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:170.42-170.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:166.14-166.54",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "S0": "input",
+            "O": "output",
+            "I1": "input",
+            "I0": "input"
+          },
+          "connections": {
+            "S0": [ 7886 ],
+            "O": [ 7880 ],
+            "I1": [ 7885 ],
+            "I0": [ 7884 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O": {
+          "hide_name": 0,
+          "type": "MUX2_LUT8",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y1/MUX7",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:172.14-172.54",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "S0": "input",
+            "O": "output",
+            "I1": "input",
+            "I0": "input"
+          },
+          "connections": {
+            "S0": [ 7882 ],
+            "O": [ 7864 ],
+            "I1": [ 7881 ],
+            "I0": [ 7880 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_LUT4_F": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "0000001000000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y2/LUT7",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I3": "input",
+            "I2": "input",
+            "I1": "input",
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I3": [ 7805 ],
+            "I2": [ 7800 ],
+            "I1": [ 7795 ],
+            "I0": [ 7790 ],
+            "F": [ 7873 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_LUT3_F_I2_LUT4_F": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "0000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y2/LUT7",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I3": "input",
+            "I2": "input",
+            "I1": "input",
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I3": [ 7787 ],
+            "I2": [ 7716 ],
+            "I1": [ 7722 ],
+            "I0": [ 7810 ],
+            "F": [ 7876 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_LUT3_F": {
+          "hide_name": 0,
+          "type": "LUT3",
+          "parameters": {
+            "INIT": "00010000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y1/LUT6",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:143.23-144.37",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "I1": "input",
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I2": [ 7876 ],
+            "I1": [ 7818 ],
+            "I0": [ 7823 ],
+            "F": [ 7860 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_LUT2_F": {
+          "hide_name": 0,
+          "type": "LUT2",
+          "parameters": {
+            "INIT": "1000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y2/LUT6",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:139.23-140.26",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I1": "input",
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I1": [ 7767 ],
+            "I0": [ 7762 ],
+            "F": [ 7872 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1_LUT4_F": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "1000000000000000"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y1/LUT1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:159.41-159.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:153.41-153.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I3": "input",
+            "I2": "input",
+            "I1": "input",
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I3": [ 7873 ],
+            "I2": [ 7872 ],
+            "I1": [ 7779 ],
+            "I0": [ 7773 ],
+            "F": [ 7869 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_I1_MUX2_LUT5_O_I0_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "00"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y1/LUT0",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:159.41-159.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:152.41-152.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [  ],
+            "F": [ 7868 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_I1_MUX2_LUT5_O": {
+          "hide_name": 0,
+          "type": "MUX2_LUT5",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y1/MUX0",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:159.41-159.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:154.14-154.54",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "S0": "input",
+            "O": "output",
+            "I1": "input",
+            "I0": "input"
+          },
+          "connections": {
+            "S0": [ 7864 ],
+            "O": [ 7859 ],
+            "I1": [ 7869 ],
+            "I0": [ 7868 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_I0_MUX2_LUT5_O_I1_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "00"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y1/LUT3",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:158.41-158.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:153.41-153.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [  ],
+            "F": [ 7863 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "00"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y1/LUT2",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:158.41-158.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:152.41-152.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:147.23-148.48",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [  ],
+            "F": [ 7862 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_I0_MUX2_LUT5_O": {
+          "hide_name": 0,
+          "type": "MUX2_LUT5",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y1/MUX2",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:158.41-158.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:154.14-154.54",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "S0": "input",
+            "O": "output",
+            "I1": "input",
+            "I0": "input"
+          },
+          "connections": {
+            "S0": [ 7864 ],
+            "O": [ 7858 ],
+            "I1": [ 7863 ],
+            "I0": [ 7862 ]
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O": {
+          "hide_name": 0,
+          "type": "MUX2_LUT6",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y1/MUX1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:160.14-160.54",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "S0": "input",
+            "O": "output",
+            "I1": "input",
+            "I0": "input"
+          },
+          "connections": {
+            "S0": [ 7860 ],
+            "O": [ 7717 ],
+            "I1": [ 7859 ],
+            "I0": [ 7858 ]
+          }
+        },
+        "counter_DFFR_Q_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y2/ALU4",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7964 ],
+            "SUM": [ 7715 ],
+            "I3": [  ],
+            "I1": [ 7716 ],
+            "I0": [  ],
+            "COUT": [ 7783 ],
+            "CIN": [ 7814 ]
+          }
+        },
+        "$PACKER_GND_DRV": {
+          "hide_name": 1,
+          "type": "GOWIN_GND",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000010",
+            "NEXTPNR_BEL": "X0Y0/GND"
+          },
+          "port_directions": {
+            "G": "output"
+          },
+          "connections": {
+            "G": [ 7965 ]
+          }
+        },
+        "counter_DFFR_Q_9_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y2/ALU3",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7964 ],
+            "SUM": [ 7851 ],
+            "I3": [  ],
+            "I1": [ 7853 ],
+            "I0": [  ],
+            "COUT": [ 7849 ],
+            "CIN": [ 7729 ]
+          }
+        },
+        "counter_DFFR_Q_9": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y2/DFF3",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7717 ],
+            "Q": [ 7853 ],
+            "D": [ 7851 ],
+            "CLK": [ 7712 ]
+          }
+        },
+        "counter_DFFR_Q_8_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y2/ALU4",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7964 ],
+            "SUM": [ 7845 ],
+            "I3": [  ],
+            "I1": [ 7847 ],
+            "I0": [  ],
+            "COUT": [ 7843 ],
+            "CIN": [ 7849 ]
+          }
+        },
+        "counter_DFFR_Q_8": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y1/DFF4",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7717 ],
+            "Q": [ 7847 ],
+            "D": [ 8008 ],
+            "CLK": [ 7712 ]
+          }
+        },
+        "counter_DFFR_Q_7_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y2/ALU5",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7964 ],
+            "SUM": [ 7840 ],
+            "I3": [  ],
+            "I1": [ 7841 ],
+            "I0": [  ],
+            "COUT": [ 7838 ],
+            "CIN": [ 7843 ]
+          }
+        },
+        "counter_DFFR_Q_7": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y2/DFF5",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7717 ],
+            "Q": [ 7841 ],
+            "D": [ 7840 ],
+            "CLK": [ 7712 ]
+          }
+        },
+        "counter_DFFR_Q_6_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X5Y2/ALU0",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7964 ],
+            "SUM": [ 7835 ],
+            "I3": [  ],
+            "I1": [ 7836 ],
+            "I0": [  ],
+            "COUT": [ 7832 ],
+            "CIN": [ 7838 ]
+          }
+        },
+        "counter_DFFR_Q_6": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X5Y2/DFF5",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7717 ],
+            "Q": [ 7836 ],
+            "D": [ 8010 ],
+            "CLK": [ 7712 ]
+          }
+        },
+        "counter_DFFR_Q_5_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X5Y2/ALU1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7964 ],
+            "SUM": [ 7829 ],
+            "I3": [  ],
+            "I1": [ 7830 ],
+            "I0": [  ],
+            "COUT": [ 7833 ],
+            "CIN": [ 7832 ]
+          }
+        },
+        "counter_DFFR_Q_5": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X5Y2/DFF1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7717 ],
+            "Q": [ 7830 ],
+            "D": [ 7829 ],
+            "CLK": [ 7712 ]
+          }
+        },
+        "counter_DFFR_Q_4_D_ALU_SUM_CIN_ALU_COUT": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000000011000000111111",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y2/ALU1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7964 ],
+            "SUM": [ 7827 ],
+            "I3": [  ],
+            "I1": [ 7818 ],
+            "I0": [  ],
+            "COUT": [ 7825 ],
+            "CIN": [ 7969 ]
+          }
+        },
+        "counter_DFFR_Q_4_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y2/ALU2",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7964 ],
+            "SUM": [ 7821 ],
+            "I3": [  ],
+            "I1": [ 7823 ],
+            "I0": [  ],
+            "COUT": [ 7813 ],
+            "CIN": [ 7825 ]
+          }
+        },
+        "counter_DFFR_Q_4": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y1/DFF5",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7717 ],
+            "Q": [ 7823 ],
+            "D": [ 8012 ],
+            "CLK": [ 7712 ]
+          }
+        },
+        "counter_DFFR_Q_3_D_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "01"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y1/LUT2",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:135.23-136.15",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I0": "input",
+            "F": "output"
+          },
+          "connections": {
+            "I0": [ 7818 ],
+            "F": [ 7816 ]
+          }
+        },
+        "counter_DFFR_Q_3": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y1/DFF2",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7717 ],
+            "Q": [ 7818 ],
+            "D": [ 7816 ],
+            "CLK": [ 7712 ]
+          }
+        },
+        "counter_DFFR_Q_2_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y2/ALU3",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7964 ],
+            "SUM": [ 7786 ],
+            "I3": [  ],
+            "I1": [ 7787 ],
+            "I0": [  ],
+            "COUT": [ 7814 ],
+            "CIN": [ 7813 ]
+          }
+        },
+        "counter_DFFR_Q_24_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y2/ALU0",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7964 ],
+            "SUM": [ 7809 ],
+            "I3": [  ],
+            "I1": [ 7810 ],
+            "I0": [  ],
+            "COUT": [ 7807 ],
+            "CIN": [ 7784 ]
+          }
+        },
+        "counter_DFFR_Q_24": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y3/DFF2",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7717 ],
+            "Q": [ 7810 ],
+            "D": [ 8014 ],
+            "CLK": [ 7712 ]
+          }
+        },
+        "counter_DFFR_Q_23_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y2/ALU1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7964 ],
+            "SUM": [ 7804 ],
+            "I3": [  ],
+            "I1": [ 7805 ],
+            "I0": [  ],
+            "COUT": [ 7802 ],
+            "CIN": [ 7807 ]
+          }
+        },
+        "counter_DFFR_Q_23": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y3/DFF1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7717 ],
+            "Q": [ 7805 ],
+            "D": [ 8016 ],
+            "CLK": [ 7712 ]
+          }
+        },
+        "counter_DFFR_Q_22_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y2/ALU2",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7964 ],
+            "SUM": [ 7799 ],
+            "I3": [  ],
+            "I1": [ 7800 ],
+            "I0": [  ],
+            "COUT": [ 7797 ],
+            "CIN": [ 7802 ]
+          }
+        },
+        "counter_DFFR_Q_22": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y2/DFF2",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7717 ],
+            "Q": [ 7800 ],
+            "D": [ 7799 ],
+            "CLK": [ 7712 ]
+          }
+        },
+        "counter_DFFR_Q_21_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y2/ALU3",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7964 ],
+            "SUM": [ 7794 ],
+            "I3": [  ],
+            "I1": [ 7795 ],
+            "I0": [  ],
+            "COUT": [ 7792 ],
+            "CIN": [ 7797 ]
+          }
+        },
+        "counter_DFFR_Q_21": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y2/DFF3",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7717 ],
+            "Q": [ 7795 ],
+            "D": [ 7794 ],
+            "CLK": [ 7712 ]
+          }
+        },
+        "counter_DFFR_Q_20_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y2/ALU4",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7964 ],
+            "SUM": [ 7789 ],
+            "I3": [  ],
+            "I1": [ 7790 ],
+            "I0": [  ],
+            "COUT": [ 7781 ],
+            "CIN": [ 7792 ]
+          }
+        },
+        "counter_DFFR_Q_20": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y2/DFF4",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7717 ],
+            "Q": [ 7790 ],
+            "D": [ 7789 ],
+            "CLK": [ 7712 ]
+          }
+        },
+        "counter_DFFR_Q_2": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y2/DFF3",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7717 ],
+            "Q": [ 7787 ],
+            "D": [ 7786 ],
+            "CLK": [ 7712 ]
+          }
+        },
+        "counter_DFFR_Q_1_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y2/ALU5",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7964 ],
+            "SUM": [ 7721 ],
+            "I3": [  ],
+            "I1": [ 7722 ],
+            "I0": [  ],
+            "COUT": [ 7784 ],
+            "CIN": [ 7783 ]
+          }
+        },
+        "counter_DFFR_Q_19_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y2/ALU5",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7964 ],
+            "SUM": [ 7777 ],
+            "I3": [  ],
+            "I1": [ 7779 ],
+            "I0": [  ],
+            "COUT": [ 7775 ],
+            "CIN": [ 7781 ]
+          }
+        },
+        "counter_DFFR_Q_19": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X2Y2/DFF5",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7717 ],
+            "Q": [ 7779 ],
+            "D": [ 7777 ],
+            "CLK": [ 7712 ]
+          }
+        },
+        "counter_DFFR_Q_18_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y2/ALU0",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7964 ],
+            "SUM": [ 7771 ],
+            "I3": [  ],
+            "I1": [ 7773 ],
+            "I0": [  ],
+            "COUT": [ 7769 ],
+            "CIN": [ 7775 ]
+          }
+        },
+        "counter_DFFR_Q_18": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y2/DFF0",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7717 ],
+            "Q": [ 7773 ],
+            "D": [ 7771 ],
+            "CLK": [ 7712 ]
+          }
+        },
+        "counter_DFFR_Q_17_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y2/ALU1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7964 ],
+            "SUM": [ 7766 ],
+            "I3": [  ],
+            "I1": [ 7767 ],
+            "I0": [  ],
+            "COUT": [ 7764 ],
+            "CIN": [ 7769 ]
+          }
+        },
+        "counter_DFFR_Q_17": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y2/DFF1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7717 ],
+            "Q": [ 7767 ],
+            "D": [ 7766 ],
+            "CLK": [ 7712 ]
+          }
+        },
+        "counter_DFFR_Q_16_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y2/ALU2",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7964 ],
+            "SUM": [ 7761 ],
+            "I3": [  ],
+            "I1": [ 7762 ],
+            "I0": [  ],
+            "COUT": [ 7759 ],
+            "CIN": [ 7764 ]
+          }
+        },
+        "counter_DFFR_Q_16": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y2/DFF2",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7717 ],
+            "Q": [ 7762 ],
+            "D": [ 7761 ],
+            "CLK": [ 7712 ]
+          }
+        },
+        "counter_DFFR_Q_15_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y2/ALU3",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7964 ],
+            "SUM": [ 7755 ],
+            "I3": [  ],
+            "I1": [ 7757 ],
+            "I0": [  ],
+            "COUT": [ 7753 ],
+            "CIN": [ 7759 ]
+          }
+        },
+        "counter_DFFR_Q_15": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y2/DFF3",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7717 ],
+            "Q": [ 7757 ],
+            "D": [ 7755 ],
+            "CLK": [ 7712 ]
+          }
+        },
+        "counter_DFFR_Q_14_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y2/ALU4",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7964 ],
+            "SUM": [ 7749 ],
+            "I3": [  ],
+            "I1": [ 7751 ],
+            "I0": [  ],
+            "COUT": [ 7747 ],
+            "CIN": [ 7753 ]
+          }
+        },
+        "counter_DFFR_Q_14": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y3/DFF0",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7717 ],
+            "Q": [ 7751 ],
+            "D": [ 8018 ],
+            "CLK": [ 7712 ]
+          }
+        },
+        "counter_DFFR_Q_13_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y2/ALU5",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7964 ],
+            "SUM": [ 7744 ],
+            "I3": [  ],
+            "I1": [ 7745 ],
+            "I0": [  ],
+            "COUT": [ 7742 ],
+            "CIN": [ 7747 ]
+          }
+        },
+        "counter_DFFR_Q_13": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X3Y2/DFF5",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7717 ],
+            "Q": [ 7745 ],
+            "D": [ 7744 ],
+            "CLK": [ 7712 ]
+          }
+        },
+        "counter_DFFR_Q_12_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y2/ALU0",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7964 ],
+            "SUM": [ 7739 ],
+            "I3": [  ],
+            "I1": [ 7740 ],
+            "I0": [  ],
+            "COUT": [ 7737 ],
+            "CIN": [ 7742 ]
+          }
+        },
+        "counter_DFFR_Q_12": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y2/DFF0",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7717 ],
+            "Q": [ 7740 ],
+            "D": [ 7739 ],
+            "CLK": [ 7712 ]
+          }
+        },
+        "counter_DFFR_Q_11_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y2/ALU1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7964 ],
+            "SUM": [ 7733 ],
+            "I3": [  ],
+            "I1": [ 7735 ],
+            "I0": [  ],
+            "COUT": [ 7728 ],
+            "CIN": [ 7737 ]
+          }
+        },
+        "counter_DFFR_Q_11": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y2/DFF1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7717 ],
+            "Q": [ 7735 ],
+            "D": [ 7733 ],
+            "CLK": [ 7712 ]
+          }
+        },
+        "counter_DFFR_Q_10_D_ALU_SUM": {
+          "hide_name": 0,
+          "type": "ALU",
+          "parameters": {
+            "RAW_ALU_LUT": "00000000000000001100000011000000",
+            "ALU_MODE": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y2/ALU2",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "I2": "input",
+            "SUM": "output",
+            "I3": "input",
+            "I1": "input",
+            "I0": "input",
+            "COUT": "output",
+            "CIN": "input"
+          },
+          "connections": {
+            "I2": [ 7964 ],
+            "SUM": [ 7724 ],
+            "I3": [  ],
+            "I1": [ 7726 ],
+            "I0": [  ],
+            "COUT": [ 7729 ],
+            "CIN": [ 7728 ]
+          }
+        },
+        "counter_DFFR_Q_10": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X4Y2/DFF2",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7717 ],
+            "Q": [ 7726 ],
+            "D": [ 7724 ],
+            "CLK": [ 7712 ]
+          }
+        },
+        "counter_DFFR_Q_1": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y2/DFF5",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7717 ],
+            "Q": [ 7722 ],
+            "D": [ 7721 ],
+            "CLK": [ 7712 ]
+          }
+        },
+        "counter_DFFR_Q": {
+          "hide_name": 0,
+          "type": "DFFR",
+          "parameters": {
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000001",
+            "NEXTPNR_BEL": "X1Y2/DFF4",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "module_not_derived": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "RESET": "input",
+            "Q": "output",
+            "D": "input",
+            "CLK": "input"
+          },
+          "connections": {
+            "RESET": [ 7717 ],
+            "Q": [ 7716 ],
+            "D": [ 7715 ],
+            "CLK": [ 7712 ]
+          }
+        },
+        "clk_IBUF_I": {
+          "hide_name": 0,
+          "type": "IBUF",
+          "parameters": {
+            "NET_I": "NET",
+            "NET_O": "NET"
+          },
+          "attributes": {
+            "BEL_STRENGTH": "00000000000000000000000000000101",
+            "NEXTPNR_BEL": "X46Y16/IOBA",
+            "&IO_TYPE=LVCMOS33": "00000000000000000000000000000001",
+            "&PULL_MODE=UP": "00000000000000000000000000000001",
+            "keep": "00000000000000000000000000000001"
+          },
+          "port_directions": {
+            "O": "output",
+            "I": "input"
+          },
+          "connections": {
+            "O": [ 7712 ],
+            "I": [ 7708 ]
+          }
+        }
+      },
+      "netnames": {
+        "counter_DFFR_Q_14$conn$D": {
+          "hide_name": 0,
+          "bits": [ 8018 ] ,
+          "attributes": {
+            "ROUTING": "X3Y3/F0;;1;X3Y3/XD0;X3Y3/XD0/F0;1"
+          }
+        },
+        "counter_DFFR_Q_23$conn$D": {
+          "hide_name": 0,
+          "bits": [ 8016 ] ,
+          "attributes": {
+            "ROUTING": "X2Y3/F1;;1;X2Y3/XD1;X2Y3/XD1/F1;1"
+          }
+        },
+        "counter_DFFR_Q_24$conn$D": {
+          "hide_name": 0,
+          "bits": [ 8014 ] ,
+          "attributes": {
+            "ROUTING": "X2Y3/F2;;1;X2Y3/XD2;X2Y3/XD2/F2;1"
+          }
+        },
+        "counter_DFFR_Q_4$conn$D": {
+          "hide_name": 0,
+          "bits": [ 8012 ] ,
+          "attributes": {
+            "ROUTING": "X1Y1/F5;;1;X1Y1/XD5;X1Y1/XD5/F5;1"
+          }
+        },
+        "counter_DFFR_Q_6$conn$D": {
+          "hide_name": 0,
+          "bits": [ 8010 ] ,
+          "attributes": {
+            "ROUTING": "X5Y2/F5;;1;X5Y2/XD5;X5Y2/XD5/F5;1"
+          }
+        },
+        "counter_DFFR_Q_8$conn$D": {
+          "hide_name": 0,
+          "bits": [ 8008 ] ,
+          "attributes": {
+            "ROUTING": "X2Y1/F4;;1;X2Y1/XD4;X2Y1/XD4/F4;1"
+          }
+        },
+        "counter_DFFR_Q_4_D_ALU_SUM_CIN_ALU_COUT_HEAD_ALULC": {
+          "hide_name": 0,
+          "bits": [ 7969 ] ,
+          "attributes": {
+            "ROUTING": "X1Y2/COUT0;;1"
+          }
+        },
+        "led_state_DFFSE_Q_D": {
+          "hide_name": 0,
+          "bits": [ 7947 ] ,
+          "attributes": {
+            "ROUTING": "X1Y1/F0;;1;X1Y1/XD0;X1Y1/XD0/F0;1"
+          }
+        },
+        "led": {
+          "hide_name": 0,
+          "bits": [ 7709 ] ,
+          "attributes": {
+            "ROUTING": " "
+          }
+        },
+        "led_state": {
+          "hide_name": 0,
+          "bits": [ 7945 ] ,
+          "attributes": {
+            "ROUTING": "X1Y1/X01;X1Y1/X01/Q0;1;X1Y1/A0;X1Y1/A0/X01;1;X1Y1/Q0;;1;X1Y1/S800;X1Y1/S800/Q0;1;X1Y9/S130;X1Y9/S130/S808;1;X1Y10/S830;X1Y10/S830/S131;1;X1Y14/W250;X1Y14/W250/S834;1;X0Y14/A0;X0Y14/A0/W251;1"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1": {
+          "hide_name": 0,
+          "bits": [ 7939 ] ,
+          "attributes": {
+            "ROUTING": "X3Y1/F1;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:171.43-171.68|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:165.42-165.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:159.41-159.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:151.13-151.15"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O_I0": {
+          "hide_name": 0,
+          "bits": [ 7938 ] ,
+          "attributes": {
+            "ROUTING": "X3Y1/F0;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:171.43-171.68|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:165.42-165.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:159.41-159.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:151.9-151.11"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I1": {
+          "hide_name": 0,
+          "bits": [ 7934 ] ,
+          "attributes": {
+            "ROUTING": "X3Y1/F3;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:171.43-171.68|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:165.42-165.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:158.41-158.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:151.13-151.15"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0": {
+          "hide_name": 0,
+          "bits": [ 7933 ] ,
+          "attributes": {
+            "ROUTING": "X3Y1/F2;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:171.43-171.68|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:165.42-165.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:158.41-158.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:151.9-151.11"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1": {
+          "hide_name": 0,
+          "bits": [ 7931 ] ,
+          "attributes": {
+            "ROUTING": "X3Y1/OF0;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:171.43-171.68|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:165.42-165.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:157.13-157.15"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_I0": {
+          "hide_name": 0,
+          "bits": [ 7930 ] ,
+          "attributes": {
+            "ROUTING": "X3Y1/OF2;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:171.43-171.68|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:165.42-165.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:157.9-157.11"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1": {
+          "hide_name": 0,
+          "bits": [ 7926 ] ,
+          "attributes": {
+            "ROUTING": "X3Y1/F5;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:171.43-171.68|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:164.41-164.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:159.41-159.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:151.13-151.15"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_I1_MUX2_LUT5_O_I0": {
+          "hide_name": 0,
+          "bits": [ 7925 ] ,
+          "attributes": {
+            "ROUTING": "X3Y1/F4;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:171.43-171.68|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:164.41-164.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:159.41-159.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:151.9-151.11"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_I0_MUX2_LUT5_O_I1": {
+          "hide_name": 0,
+          "bits": [ 7921 ] ,
+          "attributes": {
+            "ROUTING": "X3Y1/F7;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:171.43-171.68|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:164.41-164.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:158.41-158.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:151.13-151.15"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0": {
+          "hide_name": 0,
+          "bits": [ 7920 ] ,
+          "attributes": {
+            "ROUTING": "X3Y1/F6;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:171.43-171.68|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:164.41-164.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:158.41-158.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:151.9-151.11"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_I1": {
+          "hide_name": 0,
+          "bits": [ 7918 ] ,
+          "attributes": {
+            "ROUTING": "X3Y1/OF4;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:171.43-171.68|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:164.41-164.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:157.13-157.15"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0_MUX2_LUT6_O_I0": {
+          "hide_name": 0,
+          "bits": [ 7917 ] ,
+          "attributes": {
+            "ROUTING": "X3Y1/OF6;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:171.43-171.68|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:164.41-164.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:157.9-157.11"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1": {
+          "hide_name": 0,
+          "bits": [ 7915 ] ,
+          "attributes": {
+            "ROUTING": "X3Y1/OF1;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:171.43-171.68|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:163.13-163.15"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1_MUX2_LUT7_O_I0": {
+          "hide_name": 0,
+          "bits": [ 7914 ] ,
+          "attributes": {
+            "ROUTING": "X3Y1/OF5;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:171.43-171.68|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:163.9-163.11"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1": {
+          "hide_name": 0,
+          "bits": [ 7910 ] ,
+          "attributes": {
+            "ROUTING": "X4Y1/F1;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:170.42-170.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:165.42-165.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:159.41-159.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:151.13-151.15"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O_I0": {
+          "hide_name": 0,
+          "bits": [ 7909 ] ,
+          "attributes": {
+            "ROUTING": "X4Y1/F0;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:170.42-170.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:165.42-165.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:159.41-159.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:151.9-151.11"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I1": {
+          "hide_name": 0,
+          "bits": [ 7905 ] ,
+          "attributes": {
+            "ROUTING": "X4Y1/F3;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:170.42-170.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:165.42-165.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:158.41-158.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:151.13-151.15"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I1_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0": {
+          "hide_name": 0,
+          "bits": [ 7904 ] ,
+          "attributes": {
+            "ROUTING": "X4Y1/F2;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:170.42-170.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:165.42-165.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:158.41-158.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:151.9-151.11"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1": {
+          "hide_name": 0,
+          "bits": [ 7902 ] ,
+          "attributes": {
+            "ROUTING": "X4Y1/OF0;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:170.42-170.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:165.42-165.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:157.13-157.15"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I1_MUX2_LUT6_O_I0": {
+          "hide_name": 0,
+          "bits": [ 7901 ] ,
+          "attributes": {
+            "ROUTING": "X4Y1/OF2;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:170.42-170.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:165.42-165.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:157.9-157.11"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I0_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1": {
+          "hide_name": 0,
+          "bits": [ 7897 ] ,
+          "attributes": {
+            "ROUTING": "X4Y1/F5;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:170.42-170.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:164.41-164.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:159.41-159.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:151.13-151.15"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I0_MUX2_LUT6_O_I1_MUX2_LUT5_O_I0": {
+          "hide_name": 0,
+          "bits": [ 7896 ] ,
+          "attributes": {
+            "ROUTING": "X4Y1/F4;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:170.42-170.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:164.41-164.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:159.41-159.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:151.9-151.11"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I0_MUX2_LUT6_O_I0_MUX2_LUT5_O_I1": {
+          "hide_name": 0,
+          "bits": [ 7892 ] ,
+          "attributes": {
+            "ROUTING": "X4Y1/F7;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:170.42-170.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:164.41-164.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:158.41-158.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:151.13-151.15"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I0_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0": {
+          "hide_name": 0,
+          "bits": [ 7891 ] ,
+          "attributes": {
+            "ROUTING": "X4Y1/F6;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:170.42-170.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:164.41-164.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:158.41-158.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:151.9-151.11"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I0_MUX2_LUT6_O_I1": {
+          "hide_name": 0,
+          "bits": [ 7889 ] ,
+          "attributes": {
+            "ROUTING": "X4Y1/OF4;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:170.42-170.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:164.41-164.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:157.13-157.15"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I0_MUX2_LUT6_O_I0": {
+          "hide_name": 0,
+          "bits": [ 7888 ] ,
+          "attributes": {
+            "ROUTING": "X4Y1/OF6;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:170.42-170.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:164.41-164.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:157.9-157.11"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_S0[6]": {
+          "hide_name": 0,
+          "bits": [ 7886 ] ,
+          "attributes": {
+            "ROUTING": "X3Y2/N100;X3Y2/N100/F7;1;X3Y1/E240;X3Y1/E240/N101;1;X4Y1/SEL3;X4Y1/SEL3/E241;1;X3Y2/F7;;1;X3Y2/N270;X3Y2/N270/F7;1;X3Y1/X04;X3Y1/X04/N271;1;X3Y1/SEL3;X3Y1/SEL3/X04;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I1": {
+          "hide_name": 0,
+          "bits": [ 7885 ] ,
+          "attributes": {
+            "ROUTING": "X4Y1/OF1;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:170.42-170.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:163.13-163.15"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0_MUX2_LUT7_O_I0": {
+          "hide_name": 0,
+          "bits": [ 7884 ] ,
+          "attributes": {
+            "ROUTING": "X4Y1/OF5;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:170.42-170.67|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:163.9-163.11"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_S0[7]": {
+          "hide_name": 0,
+          "bits": [ 7882 ] ,
+          "attributes": {
+            "ROUTING": "X5Y2/F7;;1;X5Y2/N100;X5Y2/N100/F7;1;X5Y1/W200;X5Y1/W200/N101;1;X3Y1/X01;X3Y1/X01/W202;1;X3Y1/SEL7;X3Y1/SEL7/X01;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I1": {
+          "hide_name": 0,
+          "bits": [ 7881 ] ,
+          "attributes": {
+            "ROUTING": "X2Y1/OF30;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:169.13-169.15"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_MUX2_LUT8_O_I0": {
+          "hide_name": 0,
+          "bits": [ 7880 ] ,
+          "attributes": {
+            "ROUTING": "X3Y1/OF30;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:169.9-169.11"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0_LUT3_F_I2[2]": {
+          "hide_name": 0,
+          "bits": [ 7876 ] ,
+          "attributes": {
+            "ROUTING": "X1Y2/F7;;1;X1Y2/SN10;X1Y2/SN10/F7;1;X1Y1/C6;X1Y1/C6/N111;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0[3]": {
+          "hide_name": 0,
+          "bits": [ 7873 ] ,
+          "attributes": {
+            "ROUTING": "X2Y2/F7;;1;X2Y2/N100;X2Y2/N100/F7;1;X2Y1/D1;X2Y1/D1/N101;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0[2]": {
+          "hide_name": 0,
+          "bits": [ 7872 ] ,
+          "attributes": {
+            "ROUTING": "X3Y2/F6;;1;X3Y2/SN20;X3Y2/SN20/F6;1;X3Y1/W260;X3Y1/W260/N121;1;X2Y1/C1;X2Y1/C1/W261;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1": {
+          "hide_name": 0,
+          "bits": [ 7869 ] ,
+          "attributes": {
+            "ROUTING": "X2Y1/F1;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:159.41-159.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:151.13-151.15"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_I1_MUX2_LUT5_O_I0": {
+          "hide_name": 0,
+          "bits": [ 7868 ] ,
+          "attributes": {
+            "ROUTING": "X2Y1/F0;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:159.41-159.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:151.9-151.11"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0[4]": {
+          "hide_name": 0,
+          "bits": [ 7864 ] ,
+          "attributes": {
+            "ROUTING": "X2Y1/SEL2;X2Y1/SEL2/X08;1;X3Y1/OF7;;1;X3Y1/W270;X3Y1/W270/OF7;1;X2Y1/X08;X2Y1/X08/W271;1;X2Y1/SEL0;X2Y1/SEL0/X08;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_I0_MUX2_LUT5_O_I1": {
+          "hide_name": 0,
+          "bits": [ 7863 ] ,
+          "attributes": {
+            "ROUTING": "X2Y1/F3;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:158.41-158.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:151.13-151.15"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_I0_MUX2_LUT5_O_I0": {
+          "hide_name": 0,
+          "bits": [ 7862 ] ,
+          "attributes": {
+            "ROUTING": "X2Y1/F2;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:158.41-158.66|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:151.9-151.11"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_S0[5]": {
+          "hide_name": 0,
+          "bits": [ 7860 ] ,
+          "attributes": {
+            "ROUTING": "X1Y1/F6;;1;X1Y1/E260;X1Y1/E260/F6;1;X2Y1/X03;X2Y1/X03/E261;1;X2Y1/SEL1;X2Y1/SEL1/X03;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_I1": {
+          "hide_name": 0,
+          "bits": [ 7859 ] ,
+          "attributes": {
+            "ROUTING": "X2Y1/OF0;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:157.13-157.15"
+          }
+        },
+        "counter_DFFR_Q_RESET_MUX2_LUT6_O_I0": {
+          "hide_name": 0,
+          "bits": [ 7858 ] ,
+          "attributes": {
+            "ROUTING": "X2Y1/OF2;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:157.9-157.11"
+          }
+        },
+        "counter[20]": {
+          "hide_name": 0,
+          "bits": [ 7853 ] ,
+          "attributes": {
+            "ROUTING": "X4Y2/B3;X4Y2/B3/Q3;1;X4Y2/Q3;;1;X4Y2/N130;X4Y2/N130/Q3;1;X4Y1/W230;X4Y1/W230/N131;1;X3Y1/B1;X3Y1/B1/W231;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "counter_DFFR_Q_9_D": {
+          "hide_name": 0,
+          "bits": [ 7851 ] ,
+          "attributes": {
+            "ROUTING": "X4Y2/F3;;1;X4Y2/XD3;X4Y2/XD3/F3;1"
+          }
+        },
+        "counter_DFFR_Q_9_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7849 ] ,
+          "attributes": {
+            "ROUTING": "X4Y2/COUT3;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_sim.v:1033.25-1033.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "counter[21]": {
+          "hide_name": 0,
+          "bits": [ 7847 ] ,
+          "attributes": {
+            "ROUTING": "X2Y1/SN20;X2Y1/SN20/Q4;1;X2Y2/E220;X2Y2/E220/S121;1;X4Y2/X01;X4Y2/X01/E222;1;X4Y2/B4;X4Y2/B4/X01;1;X2Y1/Q4;;1;X2Y1/EW10;X2Y1/EW10/Q4;1;X3Y1/A1;X3Y1/A1/E111;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "counter_DFFR_Q_8_D": {
+          "hide_name": 0,
+          "bits": [ 7845 ] ,
+          "attributes": {
+            "ROUTING": "X4Y2/F4;;1;X4Y2/W240;X4Y2/W240/F4;1;X2Y2/N240;X2Y2/N240/W242;1;X2Y1/D4;X2Y1/D4/N241;1"
+          }
+        },
+        "counter_DFFR_Q_8_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7843 ] ,
+          "attributes": {
+            "ROUTING": "X4Y2/COUT4;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_sim.v:1033.25-1033.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "counter[22]": {
+          "hide_name": 0,
+          "bits": [ 7841 ] ,
+          "attributes": {
+            "ROUTING": "X4Y2/EW20;X4Y2/EW20/Q5;1;X5Y2/C7;X5Y2/C7/E121;1;X4Y2/Q5;;1;X4Y2/X08;X4Y2/X08/Q5;1;X4Y2/B5;X4Y2/B5/X08;1"
+          }
+        },
+        "counter_DFFR_Q_7_D": {
+          "hide_name": 0,
+          "bits": [ 7840 ] ,
+          "attributes": {
+            "ROUTING": "X4Y2/F5;;1;X4Y2/XD5;X4Y2/XD5/F5;1"
+          }
+        },
+        "counter_DFFR_Q_7_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7838 ] ,
+          "attributes": {
+            "ROUTING": "X5Y2/CIN0;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_sim.v:1033.25-1033.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "counter[23]": {
+          "hide_name": 0,
+          "bits": [ 7836 ] ,
+          "attributes": {
+            "ROUTING": "X5Y2/X08;X5Y2/X08/Q5;1;X5Y2/B7;X5Y2/B7/X08;1;X5Y2/Q5;;1;X5Y2/X04;X5Y2/X04/Q5;1;X5Y2/B0;X5Y2/B0/X04;1"
+          }
+        },
+        "counter_DFFR_Q_6_D": {
+          "hide_name": 0,
+          "bits": [ 7835 ] ,
+          "attributes": {
+            "ROUTING": "X5Y2/F0;;1;X5Y2/D5;X5Y2/D5/F0;1"
+          }
+        },
+        "counter_DFFR_Q_5_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7833 ] ,
+          "attributes": {
+            "ROUTING": " ",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_sim.v:1033.25-1033.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "counter_DFFR_Q_6_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7832 ] ,
+          "attributes": {
+            "ROUTING": "X5Y2/COUT0;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_sim.v:1033.25-1033.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "counter[24]": {
+          "hide_name": 0,
+          "bits": [ 7830 ] ,
+          "attributes": {
+            "ROUTING": "X5Y2/E130;X5Y2/E130/Q1;1;X5Y2/A7;X5Y2/A7/E130;1;X5Y2/Q1;;1;X5Y2/B1;X5Y2/B1/Q1;1"
+          }
+        },
+        "counter_DFFR_Q_5_D": {
+          "hide_name": 0,
+          "bits": [ 7829 ] ,
+          "attributes": {
+            "ROUTING": "X5Y2/F1;;1;X5Y2/XD1;X5Y2/XD1/F1;1"
+          }
+        },
+        "counter_DFFR_Q_4_D_ALU_SUM_CIN_ALU_COUT_SUM": {
+          "hide_name": 0,
+          "bits": [ 7827 ] ,
+          "attributes": {
+            "ROUTING": " "
+          }
+        },
+        "counter_DFFR_Q_4_D_ALU_SUM_CIN": {
+          "hide_name": 0,
+          "bits": [ 7825 ] ,
+          "attributes": {
+            "ROUTING": "X1Y2/COUT1;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_sim.v:1033.25-1033.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "counter[1]": {
+          "hide_name": 0,
+          "bits": [ 7823 ] ,
+          "attributes": {
+            "ROUTING": "X1Y1/E130;X1Y1/E130/Q5;1;X1Y1/A6;X1Y1/A6/E130;1;X1Y1/Q5;;1;X1Y1/SN10;X1Y1/SN10/Q5;1;X1Y2/B2;X1Y2/B2/S111;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "counter_DFFR_Q_4_D": {
+          "hide_name": 0,
+          "bits": [ 7821 ] ,
+          "attributes": {
+            "ROUTING": "X1Y2/F2;;1;X1Y2/N220;X1Y2/N220/F2;1;X1Y1/X07;X1Y1/X07/N221;1;X1Y1/D5;X1Y1/D5/X07;1"
+          }
+        },
+        "counter[0]": {
+          "hide_name": 0,
+          "bits": [ 7818 ] ,
+          "attributes": {
+            "ROUTING": "X1Y1/B6;X1Y1/B6/X05;1;X1Y1/X05;X1Y1/X05/Q2;1;X1Y1/A2;X1Y1/A2/X05;1;X1Y1/Q2;;1;X1Y1/S100;X1Y1/S100/Q2;1;X1Y2/S240;X1Y2/S240/S101;1;X1Y2/B1;X1Y2/B1/S240;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "counter_DFFR_Q_3_D": {
+          "hide_name": 0,
+          "bits": [ 7816 ] ,
+          "attributes": {
+            "ROUTING": "X1Y1/F2;;1;X1Y1/XD2;X1Y1/XD2/F2;1"
+          }
+        },
+        "counter_DFFR_Q_2_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7814 ] ,
+          "attributes": {
+            "ROUTING": "X1Y2/COUT3;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_sim.v:1033.25-1033.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "counter_DFFR_Q_4_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7813 ] ,
+          "attributes": {
+            "ROUTING": "X1Y2/COUT2;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_sim.v:1033.25-1033.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "counter[5]": {
+          "hide_name": 0,
+          "bits": [ 7810 ] ,
+          "attributes": {
+            "ROUTING": "X2Y2/W270;X2Y2/W270/N131;1;X1Y2/A7;X1Y2/A7/W271;1;X2Y3/Q2;;1;X2Y3/N130;X2Y3/N130/Q2;1;X2Y2/B0;X2Y2/B0/N131;1"
+          }
+        },
+        "counter_DFFR_Q_24_D": {
+          "hide_name": 0,
+          "bits": [ 7809 ] ,
+          "attributes": {
+            "ROUTING": "X2Y2/F0;;1;X2Y2/SN20;X2Y2/SN20/F0;1;X2Y3/D2;X2Y3/D2/S121;1"
+          }
+        },
+        "counter_DFFR_Q_24_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7807 ] ,
+          "attributes": {
+            "ROUTING": "X2Y2/COUT0;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_sim.v:1033.25-1033.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "counter[6]": {
+          "hide_name": 0,
+          "bits": [ 7805 ] ,
+          "attributes": {
+            "ROUTING": "X2Y2/X02;X2Y2/X02/N211;1;X2Y2/D7;X2Y2/D7/X02;1;X2Y3/Q1;;1;X2Y3/N210;X2Y3/N210/Q1;1;X2Y2/B1;X2Y2/B1/N211;1"
+          }
+        },
+        "counter_DFFR_Q_23_D": {
+          "hide_name": 0,
+          "bits": [ 7804 ] ,
+          "attributes": {
+            "ROUTING": "X2Y2/F1;;1;X2Y2/S210;X2Y2/S210/F1;1;X2Y3/X08;X2Y3/X08/S211;1;X2Y3/D1;X2Y3/D1/X08;1"
+          }
+        },
+        "counter_DFFR_Q_23_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7802 ] ,
+          "attributes": {
+            "ROUTING": "X2Y2/COUT1;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_sim.v:1033.25-1033.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "counter[7]": {
+          "hide_name": 0,
+          "bits": [ 7800 ] ,
+          "attributes": {
+            "ROUTING": "X2Y2/X05;X2Y2/X05/Q2;1;X2Y2/C7;X2Y2/C7/X05;1;X2Y2/Q2;;1;X2Y2/X01;X2Y2/X01/Q2;1;X2Y2/B2;X2Y2/B2/X01;1"
+          }
+        },
+        "counter_DFFR_Q_22_D": {
+          "hide_name": 0,
+          "bits": [ 7799 ] ,
+          "attributes": {
+            "ROUTING": "X2Y2/F2;;1;X2Y2/XD2;X2Y2/XD2/F2;1"
+          }
+        },
+        "counter_DFFR_Q_22_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7797 ] ,
+          "attributes": {
+            "ROUTING": "X2Y2/COUT2;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_sim.v:1033.25-1033.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "counter[8]": {
+          "hide_name": 0,
+          "bits": [ 7795 ] ,
+          "attributes": {
+            "ROUTING": "X2Y2/B3;X2Y2/B3/Q3;1;X2Y2/Q3;;1;X2Y2/W130;X2Y2/W130/Q3;1;X2Y2/B7;X2Y2/B7/W130;1"
+          }
+        },
+        "counter_DFFR_Q_21_D": {
+          "hide_name": 0,
+          "bits": [ 7794 ] ,
+          "attributes": {
+            "ROUTING": "X2Y2/F3;;1;X2Y2/XD3;X2Y2/XD3/F3;1"
+          }
+        },
+        "counter_DFFR_Q_21_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7792 ] ,
+          "attributes": {
+            "ROUTING": "X2Y2/COUT3;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_sim.v:1033.25-1033.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "counter[9]": {
+          "hide_name": 0,
+          "bits": [ 7790 ] ,
+          "attributes": {
+            "ROUTING": "X2Y2/B4;X2Y2/B4/X03;1;X2Y2/Q4;;1;X2Y2/X03;X2Y2/X03/Q4;1;X2Y2/A7;X2Y2/A7/X03;1"
+          }
+        },
+        "counter_DFFR_Q_20_D": {
+          "hide_name": 0,
+          "bits": [ 7789 ] ,
+          "attributes": {
+            "ROUTING": "X2Y2/F4;;1;X2Y2/XD4;X2Y2/XD4/F4;1"
+          }
+        },
+        "counter[2]": {
+          "hide_name": 0,
+          "bits": [ 7787 ] ,
+          "attributes": {
+            "ROUTING": "X1Y2/X02;X1Y2/X02/Q3;1;X1Y2/D7;X1Y2/D7/X02;1;X1Y2/Q3;;1;X1Y2/B3;X1Y2/B3/Q3;1"
+          }
+        },
+        "counter_DFFR_Q_2_D": {
+          "hide_name": 0,
+          "bits": [ 7786 ] ,
+          "attributes": {
+            "ROUTING": "X1Y2/F3;;1;X1Y2/XD3;X1Y2/XD3/F3;1"
+          }
+        },
+        "counter_DFFR_Q_1_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7784 ] ,
+          "attributes": {
+            "ROUTING": "X2Y2/CIN0;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_sim.v:1033.25-1033.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "counter_DFFR_Q_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7783 ] ,
+          "attributes": {
+            "ROUTING": "X1Y2/COUT4;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_sim.v:1033.25-1033.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "counter_DFFR_Q_20_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7781 ] ,
+          "attributes": {
+            "ROUTING": "X2Y2/COUT4;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_sim.v:1033.25-1033.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "counter[10]": {
+          "hide_name": 0,
+          "bits": [ 7779 ] ,
+          "attributes": {
+            "ROUTING": "X2Y2/W100;X2Y2/W100/Q5;1;X2Y2/B5;X2Y2/B5/W100;1;X2Y2/Q5;;1;X2Y2/N130;X2Y2/N130/Q5;1;X2Y1/B1;X2Y1/B1/N131;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "counter_DFFR_Q_19_D": {
+          "hide_name": 0,
+          "bits": [ 7777 ] ,
+          "attributes": {
+            "ROUTING": "X2Y2/F5;;1;X2Y2/XD5;X2Y2/XD5/F5;1"
+          }
+        },
+        "counter_DFFR_Q_19_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7775 ] ,
+          "attributes": {
+            "ROUTING": "X3Y2/CIN0;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_sim.v:1033.25-1033.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "counter[11]": {
+          "hide_name": 0,
+          "bits": [ 7773 ] ,
+          "attributes": {
+            "ROUTING": "X3Y2/X05;X3Y2/X05/Q0;1;X3Y2/B0;X3Y2/B0/X05;1;X3Y2/Q0;;1;X3Y2/EW10;X3Y2/EW10/Q0;1;X2Y2/N250;X2Y2/N250/W111;1;X2Y1/A1;X2Y1/A1/N251;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "counter_DFFR_Q_18_D": {
+          "hide_name": 0,
+          "bits": [ 7771 ] ,
+          "attributes": {
+            "ROUTING": "X3Y2/F0;;1;X3Y2/XD0;X3Y2/XD0/F0;1"
+          }
+        },
+        "counter_DFFR_Q_18_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7769 ] ,
+          "attributes": {
+            "ROUTING": "X3Y2/COUT0;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_sim.v:1033.25-1033.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "counter[12]": {
+          "hide_name": 0,
+          "bits": [ 7767 ] ,
+          "attributes": {
+            "ROUTING": "X3Y2/W130;X3Y2/W130/Q1;1;X3Y2/B6;X3Y2/B6/W130;1;X3Y2/Q1;;1;X3Y2/B1;X3Y2/B1/Q1;1"
+          }
+        },
+        "counter_DFFR_Q_17_D": {
+          "hide_name": 0,
+          "bits": [ 7766 ] ,
+          "attributes": {
+            "ROUTING": "X3Y2/F1;;1;X3Y2/XD1;X3Y2/XD1/F1;1"
+          }
+        },
+        "counter_DFFR_Q_17_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7764 ] ,
+          "attributes": {
+            "ROUTING": "X3Y2/COUT1;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_sim.v:1033.25-1033.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "counter[13]": {
+          "hide_name": 0,
+          "bits": [ 7762 ] ,
+          "attributes": {
+            "ROUTING": "X3Y2/X01;X3Y2/X01/Q2;1;X3Y2/A6;X3Y2/A6/X01;1;X3Y2/Q2;;1;X3Y2/S130;X3Y2/S130/Q2;1;X3Y2/B2;X3Y2/B2/S130;1"
+          }
+        },
+        "counter_DFFR_Q_16_D": {
+          "hide_name": 0,
+          "bits": [ 7761 ] ,
+          "attributes": {
+            "ROUTING": "X3Y2/F2;;1;X3Y2/XD2;X3Y2/XD2/F2;1"
+          }
+        },
+        "counter_DFFR_Q_16_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7759 ] ,
+          "attributes": {
+            "ROUTING": "X3Y2/COUT2;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_sim.v:1033.25-1033.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "counter[14]": {
+          "hide_name": 0,
+          "bits": [ 7757 ] ,
+          "attributes": {
+            "ROUTING": "X3Y2/B3;X3Y2/B3/Q3;1;X3Y1/SEL5;X3Y1/SEL5/X02;1;X3Y2/N230;X3Y2/N230/Q3;1;X3Y1/X02;X3Y1/X02/N231;1;X3Y1/SEL1;X3Y1/SEL1/X02;1;X4Y1/SEL5;X4Y1/SEL5/N261;1;X3Y2/Q3;;1;X3Y2/EW20;X3Y2/EW20/Q3;1;X4Y2/N260;X4Y2/N260/E121;1;X4Y1/SEL1;X4Y1/SEL1/N261;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "counter_DFFR_Q_15_D": {
+          "hide_name": 0,
+          "bits": [ 7755 ] ,
+          "attributes": {
+            "ROUTING": "X3Y2/F3;;1;X3Y2/XD3;X3Y2/XD3/F3;1"
+          }
+        },
+        "counter_DFFR_Q_15_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7753 ] ,
+          "attributes": {
+            "ROUTING": "X3Y2/COUT3;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_sim.v:1033.25-1033.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "counter[15]": {
+          "hide_name": 0,
+          "bits": [ 7751 ] ,
+          "attributes": {
+            "ROUTING": "X3Y3/N100;X3Y3/N100/Q0;1;X3Y2/B4;X3Y2/B4/N101;1;X3Y1/SEL6;X3Y1/SEL6/X07;1;X3Y1/SEL2;X3Y1/SEL2/X07;1;X3Y1/SEL4;X3Y1/SEL4/X07;1;X3Y3/N200;X3Y3/N200/Q0;1;X3Y1/X07;X3Y1/X07/N202;1;X3Y1/SEL0;X3Y1/SEL0/X07;1;X4Y1/SEL6;X4Y1/SEL6/X06;1;X4Y1/SEL2;X4Y1/SEL2/X06;1;X4Y1/SEL4;X4Y1/SEL4/X06;1;X3Y3/Q0;;1;X3Y3/E130;X3Y3/E130/Q0;1;X4Y3/N230;X4Y3/N230/E131;1;X4Y1/X06;X4Y1/X06/N232;1;X4Y1/SEL0;X4Y1/SEL0/X06;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "counter_DFFR_Q_14_D": {
+          "hide_name": 0,
+          "bits": [ 7749 ] ,
+          "attributes": {
+            "ROUTING": "X3Y2/F4;;1;X3Y2/S240;X3Y2/S240/F4;1;X3Y3/X03;X3Y3/X03/S241;1;X3Y3/D0;X3Y3/D0/X03;1"
+          }
+        },
+        "counter_DFFR_Q_14_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7747 ] ,
+          "attributes": {
+            "ROUTING": "X3Y2/COUT4;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_sim.v:1033.25-1033.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "counter[16]": {
+          "hide_name": 0,
+          "bits": [ 7745 ] ,
+          "attributes": {
+            "ROUTING": "X3Y2/X08;X3Y2/X08/Q5;1;X3Y2/B7;X3Y2/B7/X08;1;X3Y2/Q5;;1;X3Y2/W100;X3Y2/W100/Q5;1;X3Y2/B5;X3Y2/B5/W100;1"
+          }
+        },
+        "counter_DFFR_Q_13_D": {
+          "hide_name": 0,
+          "bits": [ 7744 ] ,
+          "attributes": {
+            "ROUTING": "X3Y2/F5;;1;X3Y2/XD5;X3Y2/XD5/F5;1"
+          }
+        },
+        "counter_DFFR_Q_13_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7742 ] ,
+          "attributes": {
+            "ROUTING": "X4Y2/CIN0;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_sim.v:1033.25-1033.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "counter[17]": {
+          "hide_name": 0,
+          "bits": [ 7740 ] ,
+          "attributes": {
+            "ROUTING": "X4Y2/W130;X4Y2/W130/Q0;1;X3Y2/A7;X3Y2/A7/W131;1;X4Y2/Q0;;1;X4Y2/X05;X4Y2/X05/Q0;1;X4Y2/B0;X4Y2/B0/X05;1"
+          }
+        },
+        "counter_DFFR_Q_12_D": {
+          "hide_name": 0,
+          "bits": [ 7739 ] ,
+          "attributes": {
+            "ROUTING": "X4Y2/F0;;1;X4Y2/XD0;X4Y2/XD0/F0;1"
+          }
+        },
+        "counter_DFFR_Q_12_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7737 ] ,
+          "attributes": {
+            "ROUTING": "X4Y2/COUT0;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_sim.v:1033.25-1033.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "counter[18]": {
+          "hide_name": 0,
+          "bits": [ 7735 ] ,
+          "attributes": {
+            "ROUTING": "X4Y2/B1;X4Y2/B1/Q1;1;X4Y2/Q1;;1;X4Y2/SN20;X4Y2/SN20/Q1;1;X4Y1/W220;X4Y1/W220/N121;1;X3Y1/D1;X3Y1/D1/W221;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "counter_DFFR_Q_11_D": {
+          "hide_name": 0,
+          "bits": [ 7733 ] ,
+          "attributes": {
+            "ROUTING": "X4Y2/F1;;1;X4Y2/XD1;X4Y2/XD1/F1;1"
+          }
+        },
+        "$PACKER_GND": {
+          "hide_name": 1,
+          "bits": [ 7965 ] ,
+          "attributes": {
+            "ROUTING": "X1Y1/LSR0;X1Y1/LSR0/E271;1;X0Y1/E270;X0Y1/E270/VSS;1;X0Y1/VSS;;1"
+          }
+        },
+        "$PACKER_VCC": {
+          "hide_name": 1,
+          "bits": [ 7964 ] ,
+          "attributes": {
+            "ROUTING": "X1Y2/C5;X1Y2/C5/S222;1;X1Y0/S220;X1Y0/S220/VCC;1;X2Y2/C4;X2Y2/C4/S202;1;X2Y0/S200;X2Y0/S200/VCC;1;X2Y0/VCC;;1;X3Y2/C0;X3Y2/C0/E261;1;X2Y2/E260;X2Y2/E260/VCC;1;X3Y2/C2;X3Y2/C2/S241;1;X3Y1/S240;X3Y1/S240/VCC;1;X3Y1/VCC;;1;X2Y2/C1;X2Y2/C1/N262;1;X2Y4/N260;X2Y4/N260/VCC;1;X2Y4/VCC;;1;X0Y0/C4;X0Y0/C4/S201;1;X0Y0/N200;X0Y0/N200/VCC;1;X0Y0/VCC;;1;X1Y2/C1;X1Y2/C1/N261;1;X1Y3/N260;X1Y3/N260/VCC;1;X1Y3/VCC;;1;X1Y2/C0;X1Y2/C0/N242;1;X1Y4/N240;X1Y4/N240/VCC;1;X1Y4/VCC;;1;X4Y2/C5;X4Y2/C5/S202;1;X4Y0/S200;X4Y0/S200/VCC;1;X4Y0/VCC;;1;X2Y2/C2;X2Y2/C2/S261;1;X2Y1/S260;X2Y1/S260/VCC;1;X2Y1/VCC;;1;X3Y2/C4;X3Y2/C4/N222;1;X3Y4/N220;X3Y4/N220/VCC;1;X3Y4/VCC;;1;X4Y2/C1;X4Y2/C1/S241;1;X4Y1/S240;X4Y1/S240/VCC;1;X4Y1/VCC;;1;X5Y2/C0;X5Y2/C0/S242;1;X5Y0/S240;X5Y0/S240/VCC;1;X5Y0/VCC;;1;X2Y2/C3;X2Y2/C3/E242;1;X0Y2/E240;X0Y2/E240/VCC;1;X0Y2/VCC;;1;X4Y2/C2;X4Y2/C2/N262;1;X4Y4/N260;X4Y4/N260/VCC;1;X4Y4/VCC;;1;X1Y2/C2;X1Y2/C2/S242;1;X1Y0/S240;X1Y0/S240/VCC;1;X1Y0/VCC;;1;X3Y2/C3;X3Y2/C3/S242;1;X3Y0/S240;X3Y0/S240/VCC;1;X3Y0/VCC;;1;X5Y2/C1;X5Y2/C1/W242;1;X7Y2/W240;X7Y2/W240/VCC;1;X7Y2/VCC;;1;X2Y2/C5;X2Y2/C5/N221;1;X2Y3/N220;X2Y3/N220/VCC;1;X2Y3/VCC;;1;X3Y2/C5;X3Y2/C5/N221;1;X3Y3/N220;X3Y3/N220/VCC;1;X3Y3/VCC;;1;X4Y2/C3;X4Y2/C3/W262;1;X6Y2/W260;X6Y2/W260/VCC;1;X6Y2/VCC;;1;X2Y2/C0;X2Y2/C0/X04;1;X2Y2/X04;X2Y2/X04/VCC;1;X2Y2/VCC;;1;X4Y2/C4;X4Y2/C4/W241;1;X5Y2/W240;X5Y2/W240/VCC;1;X5Y2/VCC;;1;X4Y2/C0;X4Y2/C0/X04;1;X4Y2/X04;X4Y2/X04/VCC;1;X4Y2/VCC;;1;X1Y2/C4;X1Y2/C4/S201;1;X1Y1/S200;X1Y1/S200/VCC;1;X1Y1/VCC;;1;X1Y2/C3;X1Y2/C3/X04;1;X1Y2/X04;X1Y2/X04/VCC;1;X1Y2/VCC;;1;X3Y2/C1;X3Y2/C1/X04;1;X3Y2/X04;X3Y2/X04/VCC;1;X3Y2/VCC;;1"
+          }
+        },
+        "counter_DFFR_Q_10_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7729 ] ,
+          "attributes": {
+            "ROUTING": "X4Y2/COUT2;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_sim.v:1033.25-1033.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "counter_DFFR_Q_11_D_ALU_SUM_COUT": {
+          "hide_name": 0,
+          "bits": [ 7728 ] ,
+          "attributes": {
+            "ROUTING": "X4Y2/COUT1;;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/arith_map.v:57.7-63.5|/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_sim.v:1033.25-1033.29",
+            "abc9_carry": "00000000000000000000000000000001"
+          }
+        },
+        "counter[19]": {
+          "hide_name": 0,
+          "bits": [ 7726 ] ,
+          "attributes": {
+            "ROUTING": "X4Y2/S130;X4Y2/S130/Q2;1;X4Y2/B2;X4Y2/B2/S130;1;X4Y2/Q2;;1;X4Y2/W100;X4Y2/W100/Q2;1;X3Y2/N240;X3Y2/N240/W101;1;X3Y1/C1;X3Y1/C1/N241;1",
+            "src": "/Applications/oss-cad-suite/libexec/../share/yosys/gowin/cells_map.v:130.20-130.21",
+            "force_downto": "00000000000000000000000000000001"
+          }
+        },
+        "counter_DFFR_Q_10_D": {
+          "hide_name": 0,
+          "bits": [ 7724 ] ,
+          "attributes": {
+            "ROUTING": "X4Y2/F2;;1;X4Y2/XD2;X4Y2/XD2/F2;1"
+          }
+        },
+        "counter[4]": {
+          "hide_name": 0,
+          "bits": [ 7722 ] ,
+          "attributes": {
+            "ROUTING": "X1Y2/B7;X1Y2/B7/X08;1;X1Y2/Q5;;1;X1Y2/X08;X1Y2/X08/Q5;1;X1Y2/B5;X1Y2/B5/X08;1"
+          }
+        },
+        "counter_DFFR_Q_1_D": {
+          "hide_name": 0,
+          "bits": [ 7721 ] ,
+          "attributes": {
+            "ROUTING": "X1Y2/F5;;1;X1Y2/XD5;X1Y2/XD5/F5;1"
+          }
+        },
+        "counter_DFFR_Q_RESET": {
+          "hide_name": 0,
+          "bits": [ 7717 ] ,
+          "attributes": {
+            "ROUTING": "X2Y0/N250;X2Y0/N250/N111;1;X2Y1/X06;X2Y1/X06/S252;1;X2Y1/LSR2;X2Y1/LSR2/X06;1;X2Y2/LSR2;X2Y2/LSR2/X08;1;X1Y1/CE0;X1Y1/CE0/W211;1;X1Y1/LSR2;X1Y1/LSR2/W211;1;X2Y2/X08;X2Y2/X08/S211;1;X2Y2/LSR1;X2Y2/LSR1/X08;1;X2Y1/W210;X2Y1/W210/OF1;1;X1Y1/LSR1;X1Y1/LSR1/W211;1;X1Y2/LSR2;X1Y2/LSR2/W211;1;X3Y2/LSR1;X3Y2/LSR1/E211;1;X3Y2/LSR0;X3Y2/LSR0/E211;1;X2Y3/LSR1;X2Y3/LSR1/X06;1;X3Y2/LSR2;X3Y2/LSR2/E211;1;X2Y3/X06;X2Y3/X06/S212;1;X2Y3/LSR0;X2Y3/LSR0/X06;1;X2Y2/W210;X2Y2/W210/S111;1;X1Y2/LSR1;X1Y2/LSR1/W211;1;X4Y2/LSR2;X4Y2/LSR2/E212;1;X4Y2/LSR0;X4Y2/LSR0/E212;1;X4Y2/LSR1;X4Y2/LSR1/E212;1;X2Y1/S210;X2Y1/S210/OF1;1;X2Y3/E210;X2Y3/E210/S212;1;X3Y3/LSR0;X3Y3/LSR0/E211;1;X5Y2/LSR0;X5Y2/LSR0/E211;1;X2Y1/OF1;;1;X2Y1/SN10;X2Y1/SN10/OF1;1;X2Y2/E210;X2Y2/E210/S111;1;X4Y2/E210;X4Y2/E210/E212;1;X5Y2/LSR2;X5Y2/LSR2/E211;1"
+          }
+        },
+        "counter[3]": {
+          "hide_name": 0,
+          "bits": [ 7716 ] ,
+          "attributes": {
+            "ROUTING": "X1Y2/N130;X1Y2/N130/Q4;1;X1Y2/C7;X1Y2/C7/N130;1;X1Y2/Q4;;1;X1Y2/N240;X1Y2/N240/Q4;1;X1Y2/B4;X1Y2/B4/N240;1"
+          }
+        },
+        "counter_DFFR_Q_D": {
+          "hide_name": 0,
+          "bits": [ 7715 ] ,
+          "attributes": {
+            "ROUTING": "X1Y2/F4;;1;X1Y2/XD4;X1Y2/XD4/F4;1"
+          }
+        },
+        "clk_IBUF_I_O": {
+          "hide_name": 0,
+          "bits": [ 7712 ] ,
+          "attributes": {
+            "ROUTING": "X1Y1/CLK0;X1Y1/CLK0/GB00;5;X2Y1/CLK2;X2Y1/CLK2/GB00;5;X4Y2/CLK2;X4Y2/CLK2/GB00;5;X5Y2/CLK2;X5Y2/CLK2/GB00;5;X5Y2/CLK0;X5Y2/CLK0/GB00;5;X1Y1/CLK2;X1Y1/CLK2/GB00;5;X3Y1/GBO0;X3Y1/GBO0/GT00;5;X1Y1/CLK1;X1Y1/CLK1/GB00;5;X2Y3/CLK1;X2Y3/CLK1/GB00;5;X2Y3/CLK0;X2Y3/CLK0/GB00;5;X2Y2/CLK1;X2Y2/CLK1/GB00;5;X1Y2/CLK1;X1Y2/CLK1/GB00;5;X2Y2/CLK2;X2Y2/CLK2/GB00;5;X3Y2/CLK0;X3Y2/CLK0/GB00;5;X3Y2/CLK1;X3Y2/CLK1/GB00;5;X2Y3/GB00;X3Y3/GBO0/GT00;5;X3Y3/CLK0;X3Y3/CLK0/GB00;5;X3Y2/CLK2;X3Y2/CLK2/GB00;5;X4Y2/CLK0;X4Y2/CLK0/GB00;5;X4Y2/CLK1;X4Y2/CLK1/GB00;5;X26Y9/SPINE8;X26Y9/SPINE8/PCLKR1;5;X3Y1/GT00;X3Y1/GT00/SPINE8;5;X4Y2/GB00;X3Y2/GBO0/GT00;5;X1Y2/CLK2;X1Y2/CLK2/GB00;5;X46Y16/F6;;5"
+          }
+        },
+        "clk": {
+          "hide_name": 0,
+          "bits": [ 7708 ] ,
+          "attributes": {
+            "ROUTING": " "
+          }
+        }
+      }
+    }
+  }
+}
